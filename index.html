@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Instagram Reel Demo</title>
+
+  <!-- Open Graph Meta Tags for Discord Preview -->
+  <meta property="og:title" content="Never miss a post from mental.queen.lamiya" />
+  <meta property="og:description" content="Sign up for Instagram to stay in the loop. Powered by a custom preview UI." />
+  <meta property="og:image" content="https://i.imgur.com/A9PHTxs.jpeg" />
+  <meta property="og:url" content="https://sudaiskhan917.github.io/my-site-9/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Instagram Reel Demo" />
+
+  <!-- Twitter Card Meta Tags (Optional) -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Never miss a post from mental.queen.lamiya" />
+  <meta name="twitter:description" content="Sign up for Instagram to stay in the loop. Powered by a custom preview UI." />
+  <meta name="twitter:image" content="https://i.imgur.com/A9PHTxs.jpeg" />
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #2f3136; /* Discord-style dark background */
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+    }
+
+    iframe {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+      z-index: 1;
+    }
+
+    .popup {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: #202225; /* Discord-like popup background */
+      color: #fff;
+      border-radius: 8px;
+      padding: 20px;
+      width: 350px;
+      text-align: center;
+      z-index: 2;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+    }
+
+    .popup img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+    }
+
+    .popup h2 {
+      font-size: 18px;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+
+    .popup p {
+      font-size: 14px;
+      color: #aaa;
+      margin-bottom: 15px;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      margin: 8px 0;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background 0.3s ease;
+    }
+
+    .btn-primary {
+      background: #5865F2;
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: #4752c4;
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: #5865F2;
+      border: 1px solid #5865F2;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(88, 101, 242, 0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background: Instagram Reel Embed -->
+  <iframe src="https://www.instagram.com/reel/DNJ3-SuT0SD/embed" allowfullscreen></iframe>
+
+  <!-- Discord-style Popup -->
+  <div class="popup">
+    <img src="https://i.imgur.com/A9PHTxs.jpeg" alt="Profile" />
+    <h2>Never miss a post from<br><b>mental.queen.lamiya</b></h2>
+    <p>Sign up for Instagram to stay in the loop.<br>
+      By continuing, you agree to Instagram’s Terms of Use and Privacy Policy.</p>
+    <button class="btn btn-primary" onclick="signup()">Sign up</button>
+    <button class="btn btn-secondary" onclick="login()">Log In</button>
+  </div>
+
+  <script>
+    function signup() {
+      alert("This is just a demo. No real signup.");
+    }
+
+    function login() {
+      // Safe redirect demo
+      window.location.href = "https://eligible-zero-household-excitement.trycloudflare.com/";
+    }
+  </script>
+</body>
+</html>
